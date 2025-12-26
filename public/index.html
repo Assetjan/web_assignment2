@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment 2 — API Dashboard</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="bg"></div>
+
+    <header class="topbar">
+      <div class="container">
+        <div class="brand">
+          <div class="logo">A2</div>
+          <div>
+            <h1>API Dashboard</h1>
+            <p>Random User + Country + Exchange Rates + News</p>
+          </div>
+        </div>
+
+        <button id="btn" class="btn">
+          <span id="btnText">Get random user</span>
+          <span id="btnSpinner" class="spinner hidden" aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="status" class="status hidden"></section>
+
+      <div class="grid">
+        <section class="card" id="userCard">
+          <div class="cardHeader">
+            <h2>User</h2>
+            <span class="badge">RandomUser</span>
+          </div>
+          <div class="skeleton" id="userSkeleton"></div>
+          <div class="cardBody hidden" id="userBody"></div>
+        </section>
+
+        <section class="card" id="countryCard">
+          <div class="cardHeader">
+            <h2>Country</h2>
+            <span class="badge">REST Countries</span>
+          </div>
+          <div class="skeleton" id="countrySkeleton"></div>
+          <div class="cardBody hidden" id="countryBody"></div>
+        </section>
+
+        <section class="card" id="ratesCard">
+          <div class="cardHeader">
+            <h2>Exchange Rates</h2>
+            <span class="badge">ExchangeRate-API</span>
+          </div>
+          <div class="skeleton" id="ratesSkeleton"></div>
+          <div class="cardBody hidden" id="ratesBody"></div>
+        </section>
+      </div>
+
+      <section class="card news" id="newsCard">
+        <div class="cardHeader">
+          <h2>Top headlines</h2>
+          <span class="badge">NewsAPI</span>
+        </div>
+        <div class="skeleton" id="newsSkeleton"></div>
+        <div class="cardBody hidden" id="newsBody"></div>
+      </section>
+
+      <footer class="footer">
+        <span id="footerText">Server-side APIs • Port 3000</span>
+      </footer>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
